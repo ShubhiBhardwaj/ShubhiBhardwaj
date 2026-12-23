@@ -22,9 +22,9 @@ I turn messy, real-world data into clear decisions. I care most about the **"so 
 
 My [**Notion portfolio**](https://shubhi-bhardwaj.notion.site/Shubhi-Bhardwaj-40ecf1ffac53809fb560d5b5d0306b57) has the stories behind the code, written for people, not just programmers:
 
-- **Who bore the rise in U.S. credit card debt?** (my MA thesis, in plain English)
-- **How much of Canada's carbon tax showed up in gas prices?**
-- **How can Canada stay competitive beyond the U.S.?** (case competition, runner-up)
+- **Who bore the rise in U.S. credit card debt?** (My MA thesis)
+- **How much of Canada's carbon tax showed up in gas prices?** (Public Economics - Term Paper)
+- **How can Canada stay competitive beyond the U.S.?** (International Trade Policy - case competition, runner-up)
 - **The story so far:** Delhi → Bangalore → Canada
 
 👉 **[Open my portfolio](https://shubhi-bhardwaj.notion.site/Shubhi-Bhardwaj-40ecf1ffac53809fb560d5b5d0306b57)**
