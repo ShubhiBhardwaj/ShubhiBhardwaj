@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Shubhi Bhardwaj</h1>
-<h3 align="center"> MA Economics, McMaster University</h3>
+<h3 align="center"> Economist | Data Anlytics | Policy Analyst 
+<h3 align="center">  MA Economics, McMaster University</h3>
 
 <p align="center">
   <a href="https://shubhi-bhardwaj.notion.site/Shubhi-Bhardwaj-40ecf1ffac53809fb560d5b5d0306b57"><img src="https://img.shields.io/badge/📖_Read_my_case_studies-Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Portfolio"></a>
