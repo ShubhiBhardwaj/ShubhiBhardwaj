@@ -14,7 +14,6 @@ I turn messy data into clear, decision-ready insight, with a growing focus on **
 
 - 💼 **3+ years** of work experience across **product strategy and analytics**
 - 🎓 **MA Economics, McMaster University:** econometrics, international trade, public economics (taxation and policy), labour economics, and micro and macroeconomics
-- 💰 **Interested in finance:** my recent projects model mortgage default, portfolio risk (VaR and stress tests) and bank customer churn
 - 📍 Greater Toronto Area, Canada
 
 ---
