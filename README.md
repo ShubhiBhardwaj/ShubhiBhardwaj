@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shubhi Bhardwaj</h1>
-<h3 align="center">Applied economist and data analyst · MA Economics, McMaster University</h3>
+<h3 align="center">Data and economic analyst · MA Economics, McMaster University</h3>
 
 <p align="center">
   <a href="https://shubhi-bhardwaj.notion.site/Shubhi-Bhardwaj-40ecf1ffac53809fb560d5b5d0306b57"><img src="https://img.shields.io/badge/📖_Read_my_case_studies-Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Portfolio"></a>
@@ -9,11 +9,11 @@
 
 ---
 
-I turn messy, real-world data into clear decisions. I care most about the **"so what"**: how the numbers change a policy, a program or a business call.
+I turn messy data into clear, decision-ready insight, with a growing focus on **finance**: credit risk, markets and how economic conditions show up in a balance sheet.
 
-- 📊 **4 years** across data analytics for a poverty-graduation program in 8 Indian states (The Nudge Institute) and program delivery in EdTech (upGrad)
-- 🎓 MA Economics from McMaster: econometrics, labour, public and trade economics
-- 🔍 Open to roles in **data analytics, economic research, policy and credit/financial risk**
+- 💼 **3+ years** of work experience across **product strategy and analytics**
+- 🎓 **MA Economics, McMaster University:** econometrics, international trade, public economics (taxation and policy), labour economics, and micro and macroeconomics
+- 💰 **Interested in finance:** my recent projects model mortgage default, portfolio risk (VaR and stress tests) and bank customer churn
 - 📍 Greater Toronto Area, Canada
 
 ---
