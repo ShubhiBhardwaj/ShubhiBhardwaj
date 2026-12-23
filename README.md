@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shubhi Bhardwaj</h1>
-<h3 align="center">Economist | Data Analyst | Policy Analyst</h3>
+<h3 align="center">Data & Economic Analyst | Finance and Risk</h3>
 <p align="center"><b>MA Economics, McMaster University</b></p>
 
 <p align="center">
